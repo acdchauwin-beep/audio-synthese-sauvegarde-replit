@@ -1,28 +1,17 @@
-kind = "web"
-previewPath = "/"
-title = "Audio Synthèse"
-description = "Une application française qui transforme des fichiers audio en transcription, résumé clair, points clés et synthèse détaillée."
+kind = "design"
+previewPath = "/__mockup"
+title = "Canvas"
 version = "1.0.0"
-id = "artifacts/audio-synthese"
-router = "path"
+id = "XegfDyZt7HqfW2Bb8Ghoy"
 
 [[services]]
-name = "web"
-paths = [ "/" ]
-localPort = 25439
-
-[services.development]
-run = "pnpm --filter @workspace/audio-synthese run dev"
-
-[services.production]
-build = [ "pnpm", "--filter", "@workspace/audio-synthese", "run", "build" ]
-serve = "static"
-publicDir = "artifacts/audio-synthese/dist/public"
-
-[[services.production.rewrites]]
-from = "/*"
-to = "/index.html"
+localPort = 8081
+name = "Component Preview Server"
+paths = ["/__mockup"]
 
 [services.env]
-PORT = "25439"
-BASE_PATH = "/"
+PORT = "8081"
+BASE_PATH = "/__mockup"
+
+[services.development]
+run = "pnpm --filter @workspace/mockup-sandbox run dev"
