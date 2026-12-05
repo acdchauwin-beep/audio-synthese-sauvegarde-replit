@@ -1,0 +1,1 @@
+- [Gemini audio API behavior](gemini-audio-api.md) — pin the beta API version and smoke-test uploaded audio; health checks alone miss unsupported audio requests.
